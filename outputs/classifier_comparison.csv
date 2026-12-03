@@ -1,0 +1,4 @@
+modelo,train_seconds,val_accuracy,val_precision_macro,val_recall_macro,val_f1_macro,val_precision_weighted,val_recall_weighted,val_f1_weighted
+LinearSVC,4.31,0.9167,0.9168,0.9167,0.9167,0.9168,0.9167,0.9167
+LogisticRegression,4.85,0.9141,0.9141,0.9141,0.914,0.9141,0.9141,0.914
+MultinomialNB,0.02,0.9113,0.9113,0.9113,0.9111,0.9113,0.9113,0.9111

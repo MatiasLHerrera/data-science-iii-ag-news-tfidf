@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "docs": 7600,
+  "preprocess_seconds": 16.406,
+  "vectorize_predict_seconds": 1.465,
+  "total_seconds": 17.871,
+  "ms_per_doc": 2.351,
+  "note": "Inferencia end-to-end: limpieza + lematizacion SpaCy + TF-IDF + LinearSVC"
+}

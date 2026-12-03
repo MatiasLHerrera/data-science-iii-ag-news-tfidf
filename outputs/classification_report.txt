@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+    Business     0.8776    0.8795    0.8785      1900
+    Sci_Tech     0.8905    0.8947    0.8926      1900
+      Sports     0.9545    0.9816    0.9678      1900
+       World     0.9318    0.8989    0.9151      1900
+
+    accuracy                         0.9137      7600
+   macro avg     0.9136    0.9137    0.9135      7600
+weighted avg     0.9136    0.9137    0.9135      7600
